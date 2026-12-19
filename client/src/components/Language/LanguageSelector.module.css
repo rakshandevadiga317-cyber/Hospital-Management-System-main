@@ -1,0 +1,84 @@
+.selectorWrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.langLabel {
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: #475569;
+  display: flex;
+  align-items: center;
+}
+
+.pillGroup {
+  display: inline-flex;
+  align-items: center;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 9999px;
+  padding: 3px;
+  gap: 2px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.pillBtn {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  user-select: none;
+}
+
+.pillBtn:hover {
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.pillBtnActive {
+  background: #0d9488 !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  box-shadow: 0 2px 6px -1px rgba(13, 148, 136, 0.4), 0 1px 3px -1px rgba(13, 148, 136, 0.2);
+}
+
+.activeDot {
+  width: 5px;
+  height: 5px;
+  background-color: #a7f3d0;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.compactContainer {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 4px 8px;
+  transition: border-color 0.15s ease;
+}
+
+.compactContainer:hover {
+  border-color: #0d9488;
+}
+
+.compactSelect {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1e293b;
+  cursor: pointer;
+}

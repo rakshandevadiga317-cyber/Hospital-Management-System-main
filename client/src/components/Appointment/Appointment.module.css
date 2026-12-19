@@ -1,0 +1,115 @@
+#appointmentMain {
+    min-height: 100vh;
+    width: 100%;
+    padding: 24px 32px 48px 32px;
+    background-color: #f8fafc;
+}
+
+.pageTitle {
+    color: #0f172a;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pageTitle::before {
+    content: '';
+    display: inline-block;
+    width: 4px;
+    height: 24px;
+    background: #0d9488;
+    border-radius: 4px;
+}
+
+#slotGrid {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 28px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 32px;
+}
+
+#calendarDiv {
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#slotCreationDiv {
+    padding-left: 8px;
+}
+
+#appointmentMain h4 {
+    color: #0f172a;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.availableSlotsHeader {
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+.availableSlotsHeader h4 {
+    color: #0f172a;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.availableSlotsHeader p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.slotCard {
+    padding: 10px 18px;
+    background: #ffffff;
+    border: 1.5px solid #0d9488;
+    color: #0d9488;
+    font-weight: 600;
+    border-radius: 12px;
+    margin: 8px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 2px 4px rgba(13, 148, 136, 0.1);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slotCard:hover {
+    background: #0d9488;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(13, 148, 136, 0.25);
+}
+
+@media screen and (max-width: 1024px) {
+    #slotGrid {
+        grid-template-columns: 1fr;
+    }
+    #appointmentMain {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #calendarDiv {
+        display: none;
+    }
+}

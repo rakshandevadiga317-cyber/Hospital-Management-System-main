@@ -1,0 +1,238 @@
+.loginWrapper {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 10% 20%, rgba(204, 251, 241, 0.5) 0%, rgba(248, 250, 252, 1) 80%);
+    padding: 32px 16px;
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    box-sizing: border-box;
+}
+
+.loginContainer {
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.topBarNav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 4px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.backHomeBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #0f766e;
+    background: #ffffff;
+    padding: 8px 16px;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #ccfbf1;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.backHomeBtn:hover {
+    background: #ecfdf5;
+    color: #047857;
+    transform: translateX(-3px);
+    box-shadow: 0 4px 12px rgba(13, 148, 136, 0.15);
+}
+
+.roleBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    font-size: 0.775rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.badgePatient {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+}
+
+.badgeDoctor {
+    background: #f0f9ff;
+    color: #0284c7;
+    border: 1px solid #bae6fd;
+}
+
+.badgeAdmin {
+    background: #fffbeb;
+    color: #b45309;
+    border: 1px solid #fde68a;
+}
+
+.loginCard {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.12), 0 0 0 1px #e2e8f0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.logoSection {
+    background: linear-gradient(135deg, #0d9488 0%, #065f46 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 36px 24px 28px 24px;
+    position: relative;
+}
+
+.brandIcon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    margin: 0 auto 16px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.logoSection h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 4px;
+    color: #ffffff;
+    letter-spacing: -0.3px;
+}
+
+.tagline {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+.formContainer {
+    padding: 32px 32px 36px 32px;
+}
+
+.headerText {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.headerText h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.headerText p {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+.loginButton {
+    width: 100%;
+    padding: 13px;
+    min-height: 48px;
+    background: linear-gradient(135deg, #0d9488 0%, #047857 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 12px rgba(13, 148, 136, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loginButton:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(13, 148, 136, 0.45);
+    color: #ffffff;
+}
+
+.loginButton:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.footerPrompt {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.signupLink {
+    color: #0d9488;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.signupLink:hover {
+    text-decoration: underline;
+    color: #0f766e;
+}
+
+/* Responsiveness on Mobile Screens */
+@media (max-width: 540px) {
+    .loginWrapper {
+        padding: 16px 12px;
+        justify-content: flex-start;
+        padding-top: 24px;
+    }
+
+    .loginCard {
+        border-radius: 18px;
+    }
+
+    .formContainer {
+        padding: 24px 20px;
+    }
+
+    .logoSection {
+        padding: 28px 20px 22px 20px;
+    }
+
+    .logoSection h2 {
+        font-size: 20px;
+    }
+
+    .topBarNav {
+        padding: 0 2px;
+    }
+
+    .backHomeBtn {
+        font-size: 0.8rem;
+        padding: 7px 12px;
+    }
+
+    .roleBadge {
+        font-size: 0.72rem;
+        padding: 5px 10px;
+    }
+}
